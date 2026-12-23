@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/catalog.json
+!/previews/
+/previews/*
+!/previews/suppressors/
+!/previews/grips/
+!/previews/scopes/
+!/previews/magazines/
+/previews/*/*
+!/previews/*/w_*.png

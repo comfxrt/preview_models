@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "w_at_ar_supp",
+      "category": "suppressors",
+      "model": "w_at_ar_supp.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp.png",
+      "sha256": "2ccd39ae924e4aaaa2753a3735233f5460786fec974d19b5ce9412dfec2012bd"
+    },
+    {
+      "id": "w_at_ar_supp1",
+      "category": "suppressors",
+      "model": "w_at_ar_supp1.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp1.png",
+      "sha256": "3452453b7d56183655b64453029631f07bfc74e9165b0114c61e0e1431dd541f"
+    },
+    {
+      "id": "w_at_ar_supp10",
+      "category": "suppressors",
+      "model": "w_at_ar_supp10.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp10.png",
+      "sha256": "3cb93f3a3e9bc1759886d3512f95d05637af258a9d07a69ee4c5080d7499b861"
+    },
+    {
+      "id": "w_at_ar_supp11",
+      "category": "suppressors",
+      "model": "w_at_ar_supp11.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp11.png",
+      "sha256": "0e70866d64f4be89bff2f0041a7c1f4fa06aee76051223c1f5ae6130327b7667"
+    },
+    {
+      "id": "w_at_ar_supp2",
+      "category": "suppressors",
+      "model": "w_at_ar_supp2.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp2.png",
+      "sha256": "d5764e78e903440a300dd1636b97e68880ff1919e979ea876213a81136a5db90"
+    },
+    {
+      "id": "w_at_ar_supp27",
+      "category": "suppressors",
+      "model": "w_at_ar_supp27.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp27.png",
+      "sha256": "d7c3264fdfe17716d8ccc43520212a770bc1f790360138432e9ecf0ee2b4fbd8"
+    },
+    {
+      "id": "w_at_ar_supp3",
+      "category": "suppressors",
+      "model": "w_at_ar_supp3.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp3.png",
+      "sha256": "9eacd7a0be6eb9109e19ccdd5c12d777218ba84221a8045260a582e144079cb5"
+    },
+    {
+      "id": "w_at_ar_supp4",
+      "category": "suppressors",
+      "model": "w_at_ar_supp4.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp4.png",
+      "sha256": "b1c53717baae03579046b1818ff39adb326b272af26cb85d43e3350da13a3979"
+    },
+    {
+      "id": "w_at_ar_supp5",
+      "category": "suppressors",
+      "model": "w_at_ar_supp5.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp5.png",
+      "sha256": "89994ff86f25d52b13aeadb60d3eed3cb20d3aadbf92c928746e63ed1f71362d"
+    },
+    {
+      "id": "w_at_ar_supp6",
+      "category": "suppressors",
+      "model": "w_at_ar_supp6.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp6.png",
+      "sha256": "af2896d6d034765702bd7d9701e9ef5d4584c22a5aa4d478c33f1bea9e1b003a"
+    },
+    {
+      "id": "w_at_ar_supp7",
+      "category": "suppressors",
+      "model": "w_at_ar_supp7.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp7.png",
+      "sha256": "089579949c759a4a463d5cc300693d50cc870a6fa15d7865d914c01c29494583"
+    },
+    {
+      "id": "w_at_ar_supp8",
+      "category": "suppressors",
+      "model": "w_at_ar_supp8.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp8.png",
+      "sha256": "bce43f750483ad6fb7b45b6a8c37688cc8847ec062124f0dae96046379925671"
+    },
+    {
+      "id": "w_at_ar_supp9",
+      "category": "suppressors",
+      "model": "w_at_ar_supp9.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp9.png",
+      "sha256": "fa326d38820802edd4af961e533e124fc809965c03c6c486fb0a9dc8f44c32c8"
+    },
+    {
+      "id": "w_at_ar_supp_02",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_02.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_02.png",
+      "sha256": "ecdc25e521e4c2ca9206d0207228d0fdd09fc62251d711825ecdfc42042cde36"
+    },
+    {
+      "id": "w_at_ar_supp_021",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_021.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_021.png",
+      "sha256": "13dcdd7ce80058a241f268d509d0e340bc036b7b155e1e027a6d011c6cf38c57"
+    },
+    {
+      "id": "w_at_ar_supp_022",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_022.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_022.png",
+      "sha256": "b1c53717baae03579046b1818ff39adb326b272af26cb85d43e3350da13a3979"
+    },
+    {
+      "id": "w_at_ar_supp_0220",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_0220.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_0220.png",
+      "sha256": "324a6fa5c6271dfff45db7e700f044e4c6af609a895b57d9f304d1db223f3d0e"
+    },
+    {
+      "id": "w_at_ar_supp_0221",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_0221.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_0221.png",
+      "sha256": "d667f6cd99712063fe14d57ec59a01d4788da2198172d3f2a5239187dca3dbe2"
+    },
+    {
+      "id": "w_at_ar_supp_0222",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_0222.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_0222.png",
+      "sha256": "3f87f73748783ee0041239ce93f3a1045342382a18c793606393273e3048e5ac"
+    },
+    {
+      "id": "w_at_ar_supp_023",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_023.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_023.png",
+      "sha256": "582c2dd06e75cef79320d45a0761d827eae74549858f0dc8a15935bad9715ba2"
+    },
+    {
+      "id": "w_at_ar_supp_024",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_024.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_024.png",
+      "sha256": "956cb94ecc3f19324bb49ff4378148071f6957c9a2baf631160259e7d5ed2a53"
+    },
+    {
+      "id": "w_at_ar_supp_025",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_025.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_025.png",
+      "sha256": "0cdfbf8468a7e7b2113c9fc25eee3a2572942bc006b40ac0dd7e600b0d2fae3c"
+    },
+    {
+      "id": "w_at_ar_supp_026",
+      "category": "suppressors",
+      "model": "w_at_ar_supp_026.ydr",
+      "preview": "previews/suppressors/w_at_ar_supp_026.png",
+      "sha256": "ac29dfd76139583c41ee0abd4cc8599b1efe49976ef50799b2c8abc1b81fa2f0"
+    },
+    {
+      "id": "w_at_kac_qdss_nt4",
+      "category": "suppressors",
+      "model": "w_at_kac_qdss_nt4.ydr",
+      "preview": "previews/suppressors/w_at_kac_qdss_nt4.png",
+      "sha256": "fafb46da1dca23e5144b2d61c899165bb20bc0a1fcfc18aad9fb31e2465d9ed1"
+    },
+    {
+      "id": "w_at_kacqdsfsk7",
+      "category": "suppressors",
+      "model": "w_at_kacqdsfsk7.ydr",
+      "preview": "previews/suppressors/w_at_kacqdsfsk7.png",
+      "sha256": "bf21bfecc492280f2d408396b6cece600e1ceb6675f6690f5edc81b0721b4595"
+    },
+    {
+      "id": "w_at_pi_supp",
+      "category": "suppressors",
+      "model": "w_at_pi_supp.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp.png",
+      "sha256": "60be8f91041882c9c76bfbc13bce2650d394fddd95b673f0121d0a2f11725a29"
+    },
+    {
+      "id": "w_at_pi_supp1",
+      "category": "suppressors",
+      "model": "w_at_pi_supp1.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp1.png",
+      "sha256": "474894d57feb6ad465ef5c123488980117fec4549f8a1e71e94c31a8a91ef836"
+    },
+    {
+      "id": "w_at_pi_supp2",
+      "category": "suppressors",
+      "model": "w_at_pi_supp2.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp2.png",
+      "sha256": "fbef774603e8e6973b188bc308f42ca892bc59935c95d4c4be08415a097e79b2"
+    },
+    {
+      "id": "w_at_pi_supp210",
+      "category": "suppressors",
+      "model": "w_at_pi_supp210.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp210.png",
+      "sha256": "8e576b11f4788abb3e671abe2c881fba43f9b3ebe0bff9fe4d0e05bf67de132c"
+    },
+    {
+      "id": "w_at_pi_supp211",
+      "category": "suppressors",
+      "model": "w_at_pi_supp211.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp211.png",
+      "sha256": "e3864967fbbfd7cef8f6e11699564432eb4f9ddc67a3c99ce88d21b6f741db22"
+    },
+    {
+      "id": "w_at_pi_supp212",
+      "category": "suppressors",
+      "model": "w_at_pi_supp212.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp212.png",
+      "sha256": "c8535a97cdabc88473df563fea36ba5953928a3707bb00d893a5832e60a23f6f"
+    },
+    {
+      "id": "w_at_pi_supp213",
+      "category": "suppressors",
+      "model": "w_at_pi_supp213.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp213.png",
+      "sha256": "faebdeabf26a8b45ddeb7d0b1cb44e8fa976fe19e2b8d3e06bf535fe6fcf431e"
+    },
+    {
+      "id": "w_at_pi_supp3",
+      "category": "suppressors",
+      "model": "w_at_pi_supp3.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp3.png",
+      "sha256": "9a665da93c4f5641ddc542e740c011e43c3cbeb6eb7c098c53d6f1bffe86d794"
+    },
+    {
+      "id": "w_at_pi_supp_21",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_21.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_21.png",
+      "sha256": "3fe18e63d38cfed3b90c5f39138d55bd5faccb0cb241333878ce6aed6066f3e1"
+    },
+    {
+      "id": "w_at_pi_supp_210",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_210.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_210.png",
+      "sha256": "5cd0725dff92d4a0578fcb3d3dfc306c2e0b396eb7be8464e7927fd370226be4"
+    },
+    {
+      "id": "w_at_pi_supp_211",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_211.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_211.png",
+      "sha256": "5936eb9a2ab1d62e8d110c0b3ae597c816e15a06be53bc2fa71546c0629e758d"
+    },
+    {
+      "id": "w_at_pi_supp_212",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_212.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_212.png",
+      "sha256": "610d89d8344fbe25fcd507865331c7f4dd3043e6393be115a1c4155d178bcf89"
+    },
+    {
+      "id": "w_at_pi_supp_213",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_213.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_213.png",
+      "sha256": "8cd897f49a3006f8e5e647a8e7a09402a91566b8847c464bbda95b368aa968c9"
+    },
+    {
+      "id": "w_at_pi_supp_214",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_214.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_214.png",
+      "sha256": "9001a8fb89a8ea273e6195bb0991a626d8961dc2bd14139021081191a3fba7cc"
+    },
+    {
+      "id": "w_at_pi_supp_22",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_22.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_22.png",
+      "sha256": "b9b34a78136c0a1865fcfdf6531670617aa0335fa568691fe517d9047191046e"
+    },
+    {
+      "id": "w_at_pi_supp_23",
+      "category": "suppressors",
+      "model": "w_at_pi_supp_23.ydr",
+      "preview": "previews/suppressors/w_at_pi_supp_23.png",
+      "sha256": "54128f6a100c18c97fb62476aa63663fb45278bc71f56e594dff732ad161cac3"
+    },
+    {
+      "id": "w_at_silencerco_hybrid9",
+      "category": "suppressors",
+      "model": "w_at_silencerco_hybrid9.ydr",
+      "preview": "previews/suppressors/w_at_silencerco_hybrid9.png",
+      "sha256": "ddd23d5fd3f2df7db5c424361fcc05603d09cac36df771031c5d51d92ad6e9ce"
+    },
+    {
+      "id": "w_at_sr_supp_2",
+      "category": "suppressors",
+      "model": "w_at_sr_supp_2.ydr",
+      "preview": "previews/suppressors/w_at_sr_supp_2.png",
+      "sha256": "343ec3249fc063b289f13e55117530502608245f3ab5aba2ef825e5443e4187f"
+    },
+    {
+      "id": "w_at_sr_supp_21",
+      "category": "suppressors",
+      "model": "w_at_sr_supp_21.ydr",
+      "preview": "previews/suppressors/w_at_sr_supp_21.png",
+      "sha256": "16839a8f4155c1c4f62c7b079099e0cf0482479f960ce8696400653db0caeeaf"
+    },
+    {
+      "id": "w_at_sr_supp_22",
+      "category": "suppressors",
+      "model": "w_at_sr_supp_22.ydr",
+      "preview": "previews/suppressors/w_at_sr_supp_22.png",
+      "sha256": "b8ab3283d5992f0b3cba00dc92c98691ab8ae90ecf1da63e2d91245cdaefe7b2"
+    },
+    {
+      "id": "w_at_ar_afgrip",
+      "category": "grips",
+      "model": "w_at_ar_afgrip.ydr",
+      "preview": "previews/grips/w_at_ar_afgrip.png",
+      "sha256": "1e2fa8efc393e7dbd080472179c9bc56734cdaa00d19cc7fff6b057abaae7305"
+    },
+    {
+      "id": "w_at_ar_afgrip1",
+      "category": "grips",
+      "model": "w_at_ar_afgrip1.ydr",
+      "preview": "previews/grips/w_at_ar_afgrip1.png",
+      "sha256": "63f4b27c8977dd088c841067c9d77346c2a68909e844df6509246e6bb2ceffc9"
+    },
+    {
+      "id": "w_at_ar_afgrip2",
+      "category": "grips",
+      "model": "w_at_ar_afgrip2.ydr",
+      "preview": "previews/grips/w_at_ar_afgrip2.png",
+      "sha256": "698937e1ef726d84842a54f6c664b85c386903502abe83e70141269b76923702"
+    },
+    {
+      "id": "w_at_ar_afgrip3",
+      "category": "grips",
+      "model": "w_at_ar_afgrip3.ydr",
+      "preview": "previews/grips/w_at_ar_afgrip3.png",
+      "sha256": "2e8fa5589542ae3a53b951f99665a589f251adbd333675abf2b499aff2d128df"
+    },
+    {
+      "id": "w_at_ar_afgrip4",
+      "category": "grips",
+      "model": "w_at_ar_afgrip4.ydr",
+      "preview": "previews/grips/w_at_ar_afgrip4.png",
+      "sha256": "434b3dfe5ec61ecc2f00a7f284d43db584b326b7868ef94ab74cbde99b8f8b67"
+    },
+    {
+      "id": "w_at_bipod_folded",
+      "category": "grips",
+      "model": "w_at_bipod_folded.ydr",
+      "preview": "previews/grips/w_at_bipod_folded.png",
+      "sha256": "14b3f2021a6d06c11b3002029c8a81b878b667ff02600e6224ccda272af8684c"
+    },
+    {
+      "id": "w_at_bipod_unfolded",
+      "category": "grips",
+      "model": "w_at_bipod_unfolded.ydr",
+      "preview": "previews/grips/w_at_bipod_unfolded.png",
+      "sha256": "7a76a07a96b65acfddf6b3762bcb43e41dace14327578b50a1888818668960e0"
+    },
+    {
+      "id": "w_at_kacvecgrip",
+      "category": "grips",
+      "model": "w_at_kacvecgrip.ydr",
+      "preview": "previews/grips/w_at_kacvecgrip.png",
+      "sha256": "b63374b4462c34f50c3728bd7f4702465501412569563229db4d348441950ed6"
+    },
+    {
+      "id": "w_at_magpulafg",
+      "category": "grips",
+      "model": "w_at_magpulafg.ydr",
+      "preview": "previews/grips/w_at_magpulafg.png",
+      "sha256": "915b1ff1ea35b22a7ea367007b74ded8a01c4f8ab22392a047c6341ee77664ce"
+    },
+    {
+      "id": "w_at_magpulrvg",
+      "category": "grips",
+      "model": "w_at_magpulrvg.ydr",
+      "preview": "previews/grips/w_at_magpulrvg.png",
+      "sha256": "0fffdf54462138a9b1720c9cb978f11e6890ccf6b4fc9562bfb00050eeab6256"
+    },
+    {
+      "id": "w_at_mlafg",
+      "category": "grips",
+      "model": "w_at_mlafg.ydr",
+      "preview": "previews/grips/w_at_mlafg.png",
+      "sha256": "80a99248361388b462dbdfaeae42ab8bb4f798494d50824a8639ae5fbc5bd6ef"
+    },
+    {
+      "id": "w_at_mlbcmm3",
+      "category": "grips",
+      "model": "w_at_mlbcmm3.ydr",
+      "preview": "previews/grips/w_at_mlbcmm3.png",
+      "sha256": "99e9c461e85a6e8a06500d1095b278bc6c991298577fcf8ee902dbaed4f43f15"
+    },
+    {
+      "id": "w_at_mldd",
+      "category": "grips",
+      "model": "w_at_mldd.ydr",
+      "preview": "previews/grips/w_at_mldd.png",
+      "sha256": "614d98c58238e929902cfcf2106219bd7eb72c0a63f8a1077ba14c14c9a34ea7"
+    },
+    {
+      "id": "w_at_tdstubby",
+      "category": "grips",
+      "model": "w_at_tdstubby.ydr",
+      "preview": "previews/grips/w_at_tdstubby.png",
+      "sha256": "bad16e95c223f1b17a7f5bce4d7e7efa69932287863a80947b770c5c7e7ec47a"
+    },
+    {
+      "id": "w_at_scope_acog_ta01",
+      "category": "scopes",
+      "model": "w_at_scope_acog_ta01.ydr",
+      "preview": "previews/scopes/w_at_scope_acog_ta01.png",
+      "sha256": "11f82686854c9e3b0d89ae06c8ff8304662674a9efabf53566b77b301d7925d5"
+    },
+    {
+      "id": "w_at_scope_aimpointT1H2",
+      "category": "scopes",
+      "model": "w_at_scope_aimpointT1H2.ydr",
+      "preview": "previews/scopes/w_at_scope_aimpointT1H2.png",
+      "sha256": "fc76940c031fced5d2df7789774d81b50467ea65ef29ec8f2e737e8569d91e0a"
+    },
+    {
+      "id": "w_at_scope_burristac",
+      "category": "scopes",
+      "model": "w_at_scope_burristac.ydr",
+      "preview": "previews/scopes/w_at_scope_burristac.png",
+      "sha256": "e8766cc2c659487a62b7619aad261f4a0b8f34e28c21ef4a41bbd9c6e9e38915"
+    },
+    {
+      "id": "w_at_scope_compm4",
+      "category": "scopes",
+      "model": "w_at_scope_compm4.ydr",
+      "preview": "previews/scopes/w_at_scope_compm4.png",
+      "sha256": "75d1fba6d628e48c9eb75b2119d8428c6117fc09c91fa546d1912313b3342084"
+    },
+    {
+      "id": "w_at_scope_exps3",
+      "category": "scopes",
+      "model": "w_at_scope_exps3.ydr",
+      "preview": "previews/scopes/w_at_scope_exps3.png",
+      "sha256": "91cf18b2e15c584210a72d78145fd2ad2f5f4d15587e5a8db0b8f9b079522ecf"
+    },
+    {
+      "id": "w_at_scope_exps3g33off",
+      "category": "scopes",
+      "model": "w_at_scope_exps3g33off.ydr",
+      "preview": "previews/scopes/w_at_scope_exps3g33off.png",
+      "sha256": "25463403617e0f276b5b96adc33968c192a82df8d3158e953ccbddf1e46c2747"
+    },
+    {
+      "id": "w_at_scope_large",
+      "category": "scopes",
+      "model": "w_at_scope_large.ydr",
+      "preview": "previews/scopes/w_at_scope_large.png",
+      "sha256": "e299fd7a1c927ae0b778ed53e8316f9de8044456e8f4ec0666f02a91cc68fcd7"
+    },
+    {
+      "id": "w_at_scope_large1",
+      "category": "scopes",
+      "model": "w_at_scope_large1.ydr",
+      "preview": "previews/scopes/w_at_scope_large1.png",
+      "sha256": "5200ef0ed0dd888644404d2cfb6c45d851c0702ea024234756a94715ea61fd7c"
+    },
+    {
+      "id": "w_at_scope_large2",
+      "category": "scopes",
+      "model": "w_at_scope_large2.ydr",
+      "preview": "previews/scopes/w_at_scope_large2.png",
+      "sha256": "5200ef0ed0dd888644404d2cfb6c45d851c0702ea024234756a94715ea61fd7c"
+    },
+    {
+      "id": "w_at_scope_large3",
+      "category": "scopes",
+      "model": "w_at_scope_large3.ydr",
+      "preview": "previews/scopes/w_at_scope_large3.png",
+      "sha256": "18fd13b529b1058dbc833c3353d1ffa7f86241af8ca35706e7be966aebd65533"
+    },
+    {
+      "id": "w_at_scope_leumk4lr",
+      "category": "scopes",
+      "model": "w_at_scope_leumk4lr.ydr",
+      "preview": "previews/scopes/w_at_scope_leumk4lr.png",
+      "sha256": "57a49e75b4f8d1acfac9ff2cb5f2dc8160671c43a1a8fea5b7009b1d4f4bc3a5"
+    },
+    {
+      "id": "w_at_scope_leumk4tts",
+      "category": "scopes",
+      "model": "w_at_scope_leumk4tts.ydr",
+      "preview": "previews/scopes/w_at_scope_leumk4tts.png",
+      "sha256": "b8e29579926911789ff00859abfc1328058c8d9d7abfcacd25bc27164e1740c9"
+    },
+    {
+      "id": "w_at_scope_macro",
+      "category": "scopes",
+      "model": "w_at_scope_macro.ydr",
+      "preview": "previews/scopes/w_at_scope_macro.png",
+      "sha256": "b3ff102608330d03dce59c8868a41a5fc3273295239acf772fb403ab4690a0f0"
+    },
+    {
+      "id": "w_at_scope_macro1",
+      "category": "scopes",
+      "model": "w_at_scope_macro1.ydr",
+      "preview": "previews/scopes/w_at_scope_macro1.png",
+      "sha256": "0fc20bda6170886ea6fbeee536cdd62914c74d78d175649202dde41e30370674"
+    },
+    {
+      "id": "w_at_scope_macro12",
+      "category": "scopes",
+      "model": "w_at_scope_macro12.ydr",
+      "preview": "previews/scopes/w_at_scope_macro12.png",
+      "sha256": "b3ff102608330d03dce59c8868a41a5fc3273295239acf772fb403ab4690a0f0"
+    },
+    {
+      "id": "w_at_scope_macro2",
+      "category": "scopes",
+      "model": "w_at_scope_macro2.ydr",
+      "preview": "previews/scopes/w_at_scope_macro2.png",
+      "sha256": "bd618f32a8deac971a6ff26843a97c9e6b32027a788961ddb9f3dc9865b97133"
+    },
+    {
+      "id": "w_at_scope_macro3",
+      "category": "scopes",
+      "model": "w_at_scope_macro3.ydr",
+      "preview": "previews/scopes/w_at_scope_macro3.png",
+      "sha256": "112f2af56c7a784e2090fdae85976b79963666166c71a32a189e420c1e6c2a7b"
+    },
+    {
+      "id": "w_at_scope_macro4",
+      "category": "scopes",
+      "model": "w_at_scope_macro4.ydr",
+      "preview": "previews/scopes/w_at_scope_macro4.png",
+      "sha256": "8e01e99ed0a3bb292e97428d30ccd80033a239126365204a894a05a2e5c1b547"
+    },
+    {
+      "id": "w_at_scope_max",
+      "category": "scopes",
+      "model": "w_at_scope_max.ydr",
+      "preview": "previews/scopes/w_at_scope_max.png",
+      "sha256": "4dd563d55d272cba32addf880d7334821bf45d07d36e85bc4acca221bdcd59ae"
+    },
+    {
+      "id": "w_at_scope_max4",
+      "category": "scopes",
+      "model": "w_at_scope_max4.ydr",
+      "preview": "previews/scopes/w_at_scope_max4.png",
+      "sha256": "5c18ce17f45c04b8fb9df02a9491701fb629800e5f27f62b2c78a2bfdc4ad906"
+    },
+    {
+      "id": "w_at_scope_medium",
+      "category": "scopes",
+      "model": "w_at_scope_medium.ydr",
+      "preview": "previews/scopes/w_at_scope_medium.png",
+      "sha256": "bec7513af672aa06ed5e57aee464ce77467158bdb74a2a832952350f07487a66"
+    },
+    {
+      "id": "w_at_scope_medium11",
+      "category": "scopes",
+      "model": "w_at_scope_medium11.ydr",
+      "preview": "previews/scopes/w_at_scope_medium11.png",
+      "sha256": "d0ad0d0ce347c24be308aeb3985c10f04c447eae20b7a0aa31bfc29979d0f07a"
+    },
+    {
+      "id": "w_at_scope_medium13",
+      "category": "scopes",
+      "model": "w_at_scope_medium13.ydr",
+      "preview": "previews/scopes/w_at_scope_medium13.png",
+      "sha256": "ce0096af0cb96ee833cd7e1b442946cc106ef92a6f9b0fa9b71570e901afaa85"
+    },
+    {
+      "id": "w_at_scope_medium14",
+      "category": "scopes",
+      "model": "w_at_scope_medium14.ydr",
+      "preview": "previews/scopes/w_at_scope_medium14.png",
+      "sha256": "48d9d2a081cf816c477262628b4d49008b3005fdadf023d1451545186dbb59fc"
+    },
+    {
+      "id": "w_at_scope_medium15",
+      "category": "scopes",
+      "model": "w_at_scope_medium15.ydr",
+      "preview": "previews/scopes/w_at_scope_medium15.png",
+      "sha256": "b45b130d0d7445fb18aacb1d6daf8218821c91c6d8bbd6562fd24afe6fe0ec81"
+    },
+    {
+      "id": "w_at_scope_medium16",
+      "category": "scopes",
+      "model": "w_at_scope_medium16.ydr",
+      "preview": "previews/scopes/w_at_scope_medium16.png",
+      "sha256": "9ab0ac9ad6ef188482ef2f95c577a7f0afa2607f39e2a1eac4af3637fde61b6d"
+    },
+    {
+      "id": "w_at_scope_medium17",
+      "category": "scopes",
+      "model": "w_at_scope_medium17.ydr",
+      "preview": "previews/scopes/w_at_scope_medium17.png",
+      "sha256": "db6f80bd44785a80257376f782d1d365bed18088df82c68ce42e74297561be39"
+    },
+    {
+      "id": "w_at_scope_medium18",
+      "category": "scopes",
+      "model": "w_at_scope_medium18.ydr",
+      "preview": "previews/scopes/w_at_scope_medium18.png",
+      "sha256": "e06cd3427a449d3b9e0440148beda44ac9e48e6cb5f3553acc4f895880d4cb7b"
+    },
+    {
+      "id": "w_at_scope_medium19",
+      "category": "scopes",
+      "model": "w_at_scope_medium19.ydr",
+      "preview": "previews/scopes/w_at_scope_medium19.png",
+      "sha256": "b086e01ea9285e6cd91b0d0eb3f43d033b978eeebe8c33a051448765d7420c8e"
+    },
+    {
+      "id": "w_at_scope_medium1_backtick",
+      "category": "scopes",
+      "model": "w_at_scope_medium1`.ydr",
+      "preview": "previews/scopes/w_at_scope_medium1_backtick.png",
+      "sha256": "fe62e7d3309118faf877370913fab8c63bce80bbc3b28054e6c415d52858bd25"
+    },
+    {
+      "id": "w_at_scope_medium2",
+      "category": "scopes",
+      "model": "w_at_scope_medium2.ydr",
+      "preview": "previews/scopes/w_at_scope_medium2.png",
+      "sha256": "4aa1831af4d83ed32eb5eaca4cad62232d910a6dac20b9bee12e751749eafdff"
+    },
+    {
+      "id": "w_at_scope_medium20",
+      "category": "scopes",
+      "model": "w_at_scope_medium20.ydr",
+      "preview": "previews/scopes/w_at_scope_medium20.png",
+      "sha256": "13576d5ba7fd24dcc8eadc375c18a518c67c6877d3a7572403a1908b7d33c809"
+    },
+    {
+      "id": "w_at_scope_medium21",
+      "category": "scopes",
+      "model": "w_at_scope_medium21.ydr",
+      "preview": "previews/scopes/w_at_scope_medium21.png",
+      "sha256": "df66b93c8a0b89a67a5a46d2e6f09c9f502e7b9a7b4a2dc0e532afaa93d191b7"
+    },
+    {
+      "id": "w_at_scope_medium22",
+      "category": "scopes",
+      "model": "w_at_scope_medium22.ydr",
+      "preview": "previews/scopes/w_at_scope_medium22.png",
+      "sha256": "3dd6d809a243fcb53ef96009cf8c925f445c93136232995dc870a7f19e8cab0b"
+    },
+    {
+      "id": "w_at_scope_medium23",
+      "category": "scopes",
+      "model": "w_at_scope_medium23.ydr",
+      "preview": "previews/scopes/w_at_scope_medium23.png",
+      "sha256": "b8535238a7b271a57bcb2f62d5668ffc0be0faf1899756717e0e7be2b53eef72"
+    },
+    {
+      "id": "w_at_scope_medium24",
+      "category": "scopes",
+      "model": "w_at_scope_medium24.ydr",
+      "preview": "previews/scopes/w_at_scope_medium24.png",
+      "sha256": "d532b58f428bff2b436a2ba4d41ff7f2ef94efecf780b722afdfb9a403ac0abe"
+    },
+    {
+      "id": "w_at_scope_medium25",
+      "category": "scopes",
+      "model": "w_at_scope_medium25.ydr",
+      "preview": "previews/scopes/w_at_scope_medium25.png",
+      "sha256": "36fce6f7cb5c4447b626944c8f146416df99d88ce3186e936b06b98b5bd3039e"
+    },
+    {
+      "id": "w_at_scope_medium26",
+      "category": "scopes",
+      "model": "w_at_scope_medium26.ydr",
+      "preview": "previews/scopes/w_at_scope_medium26.png",
+      "sha256": "323020c1f91c76ede31997857844290ffb858bc29372df5942aea851f2cfe9bd"
+    },
+    {
+      "id": "w_at_scope_medium3",
+      "category": "scopes",
+      "model": "w_at_scope_medium3.ydr",
+      "preview": "previews/scopes/w_at_scope_medium3.png",
+      "sha256": "8b6fdc185effda895a1dd0191d1e386dcaa6a57b43a2c2eb9cc236f730188cff"
+    },
+    {
+      "id": "w_at_scope_medium4",
+      "category": "scopes",
+      "model": "w_at_scope_medium4.ydr",
+      "preview": "previews/scopes/w_at_scope_medium4.png",
+      "sha256": "6196936d70f6042d7548ed2a98c8352212e8f05cd3b15810aa8dc901552cf448"
+    },
+    {
+      "id": "w_at_scope_pro",
+      "category": "scopes",
+      "model": "w_at_scope_pro.ydr",
+      "preview": "previews/scopes/w_at_scope_pro.png",
+      "sha256": "3b484b4df92c2ffa3d68a84d7533e8b433727b52a8374655462c2cf83f2fd1ee"
+    },
+    {
+      "id": "w_at_scope_rmr",
+      "category": "scopes",
+      "model": "w_at_scope_rmr.ydr",
+      "preview": "previews/scopes/w_at_scope_rmr.png",
+      "sha256": "fdf27d7f3f18eb21f72aa2b17a4775053bb86ba1f364da3ace406c9fa6d31cc9"
+    },
+    {
+      "id": "w_at_scope_srs02",
+      "category": "scopes",
+      "model": "w_at_scope_srs02.ydr",
+      "preview": "previews/scopes/w_at_scope_srs02.png",
+      "sha256": "49fe4b14e943596039f523742f176b2cc6876619ffc71a71598905519e92f352"
+    },
+    {
+      "id": "w_at_sfm600",
+      "category": "scopes",
+      "model": "w_at_sfm600.ydr",
+      "preview": "previews/scopes/w_at_sfm600.png",
+      "sha256": "e82c4f1d50000d5c5dfad5299fad8aff338f9945e3bf299d67d5a16fdca97c3b"
+    },
+    {
+      "id": "w_ar_carbinerifle_luxe_mag1",
+      "category": "magazines",
+      "model": "w_ar_carbinerifle_luxe_mag1.ydr",
+      "preview": "previews/magazines/w_ar_carbinerifle_luxe_mag1.png",
+      "sha256": "734b8f97fec2f2f03aa3d789fb77388b158aa1e9dbe2eb4ad3ee9fc8bd6c4501"
+    },
+    {
+      "id": "w_ar_carbinerifle_mag1",
+      "category": "magazines",
+      "model": "w_ar_carbinerifle_mag1.ydr",
+      "preview": "previews/magazines/w_ar_carbinerifle_mag1.png",
+      "sha256": "4d078e3dd227337867ba2f9efbce32a18b63e08d3458b14bfa24f138a142df4e"
+    },
+    {
+      "id": "w_ar_pmag20",
+      "category": "magazines",
+      "model": "w_ar_pmag20.ydr",
+      "preview": "previews/magazines/w_ar_pmag20.png",
+      "sha256": "e1373e2984324c3c085bd5ce1d06b0ac33f41a703426368e0398d2aa2497468f"
+    },
+    {
+      "id": "w_ar_pmag40",
+      "category": "magazines",
+      "model": "w_ar_pmag40.ydr",
+      "preview": "previews/magazines/w_ar_pmag40.png",
+      "sha256": "3c2fc8cb4a6fe171839ba03d3f32a5262c4ee9d42a8eee7d23af07ff3d0a29b5"
+    },
+    {
+      "id": "w_ar_pmag60",
+      "category": "magazines",
+      "model": "w_ar_pmag60.ydr",
+      "preview": "previews/magazines/w_ar_pmag60.png",
+      "sha256": "328dc61979fd579f715d5746a5b613d6dc6cbfce14435aff911d810335390204"
+    },
+    {
+      "id": "w_ar_pmag_clean",
+      "category": "magazines",
+      "model": "w_ar_pmag_clean.ydr",
+      "preview": "previews/magazines/w_ar_pmag_clean.png",
+      "sha256": "def52fc79cd69abe255cb7ade70757e68582b51437f5884bbb45e2964f7f871c"
+    },
+    {
+      "id": "w_ar_pmagw",
+      "category": "magazines",
+      "model": "w_ar_pmagw.ydr",
+      "preview": "previews/magazines/w_ar_pmagw.png",
+      "sha256": "8e57faa9ced37303806110d8491ea1f54ace37d4444349a4c2e5ec3beeea98c1"
+    },
+    {
+      "id": "w_ar_stanag_std",
+      "category": "magazines",
+      "model": "w_ar_stanag_std.ydr",
+      "preview": "previews/magazines/w_ar_stanag_std.png",
+      "sha256": "d751315d123a9eae6b484e5e1592f79dfe5c27156eacfdf71777f94f138ac7d5"
+    },
+    {
+      "id": "w_sb_smg_mag2",
+      "category": "magazines",
+      "model": "w_sb_smg_mag2.ydr",
+      "preview": "previews/magazines/w_sb_smg_mag2.png",
+      "sha256": "cd2aa70fccc3513b8de16753f8f5dd72adf8582568606b75264279646bc7d6d6"
+    }
+  ]
+}
